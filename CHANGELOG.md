@@ -1,3 +1,19 @@
+## [2.7.0](https://github.com/erwanjugand/eslint-config/compare/v2.6.1...v2.7.0) (2026-12-05)
+
+### Features
+
+* **rules:** add 'vue/no-props-shadow' and 'vue/no-shadow-native-events' ([#47](https://github.com/erwanjugand/eslint-config/issues/47)) ([55b1a54](https://github.com/erwanjugand/eslint-config/commit/55b1a549f288611ad47f532d2074ccaa551e4868))
+
+### Chore
+
+* **deps:** lock file maintenance ([#44](https://github.com/erwanjugand/eslint-config/issues/44)) ([647de5f](https://github.com/erwanjugand/eslint-config/commit/647de5f2267c8110dbd2244119b72c570c3c8ad1))
+* **deps:** lock file maintenance ([#46](https://github.com/erwanjugand/eslint-config/issues/46)) ([91e02e5](https://github.com/erwanjugand/eslint-config/commit/91e02e574535090be81e6ba6d36f4586e4881365))
+* **deps:** update all non-major dependencies ([#43](https://github.com/erwanjugand/eslint-config/issues/43)) ([f11537e](https://github.com/erwanjugand/eslint-config/commit/f11537eb0eff0ddec3b20db1b8fc1fe20cf088b6))
+* **deps:** update all non-major dependencies ([#45](https://github.com/erwanjugand/eslint-config/issues/45)) ([5037449](https://github.com/erwanjugand/eslint-config/commit/50374499bcacdb673fbb3582659c0c5c16127d43))
+* **deps:** update cycjimmy/semantic-release-action action to v7 ([#40](https://github.com/erwanjugand/eslint-config/issues/40)) ([007ce61](https://github.com/erwanjugand/eslint-config/commit/007ce61b1698af7e29158323ac4fdaaa4a536dc3))
+* **deps:** update cycjimmy/semantic-release-action action to v8 ([#41](https://github.com/erwanjugand/eslint-config/issues/41)) ([3ec14e4](https://github.com/erwanjugand/eslint-config/commit/3ec14e423df7bd4a2ff299803ab91b9744bb6759))
+* **deps:** update node.js to v26 ([#42](https://github.com/erwanjugand/eslint-config/issues/42)) ([03706f3](https://github.com/erwanjugand/eslint-config/commit/03706f399526b79df776916ecbce3a68515ce608))
+
 ## [2.6.1](https://github.com/erwanjugand/eslint-config/compare/v2.6.0...v2.6.1) (2026-10-03)
 
 ### Bug Fixes
