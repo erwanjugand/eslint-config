@@ -43,6 +43,8 @@ export const config = defineConfig(vueConfig.configs['flat/recommended'], {
     'vue/no-duplicate-attr-inheritance': 'error',
     'vue/no-duplicate-class-names': 'error',
     'vue/no-import-compiler-macros': 'error',
+    'vue/no-props-shadow': 'error',
+    'vue/no-shadow-native-events': 'error',
     'vue/no-unused-emit-declarations': 'error',
     'vue/no-useless-mustaches': 'error',
     'vue/no-useless-v-bind': 'error',
